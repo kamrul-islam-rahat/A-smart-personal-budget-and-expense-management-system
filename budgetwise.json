@@ -1,0 +1,43 @@
+{
+  "transactions": [
+    {
+      "type": "Expense",
+      "description": "food",
+      "amount": 500,
+      "date": "2026-12-03"
+    },
+    {
+      "type": "Income",
+      "description": "salary",
+      "amount": 1000,
+      "date": "2026-12-03"
+    },
+    {
+      "type": "Expense",
+      "description": "travel cost",
+      "amount": 300,
+      "date": "2026-12-03"
+    },
+    {
+      "type": "Expense",
+      "description": "shopping",
+      "amount": 820,
+      "date": "2026-11-03"
+    },
+    {
+      "type": "Expense",
+      "description": "cold drinks",
+      "amount": 50,
+      "date": "2026-12-03"
+    },
+    {
+      "type": "Expense",
+      "description": "accessories",
+      "amount": 150,
+      "date": "2026-12-03"
+    }
+  ],
+  "limits": {
+    "2026-12": 1000
+  }
+}
